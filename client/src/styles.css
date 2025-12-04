@@ -14,7 +14,7 @@ body {
 
 /* ----------- Container ----------- */
 .container {
-  max-width: 850px;
+  max-width: 550px;
   margin: auto;
   background: #ffffffcc;
   backdrop-filter: blur(12px);
@@ -51,6 +51,7 @@ h1 {
   border: 1px solid #cfd6e0;
   background: #f8fafc;
   transition: 0.2s ease;
+  width: 35%;
 }
 
 .task-form input:focus {
