@@ -1,0 +1,197 @@
+/* ----------- Global Reset ----------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+  color: #1e1e2f;
+  padding: 40px 10px;
+}
+
+/* ----------- Container ----------- */
+.container {
+  max-width: 850px;
+  margin: auto;
+  background: #ffffffcc;
+  backdrop-filter: blur(12px);
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+  color: #1f2d3d;
+}
+
+/* ----------- Task Form ----------- */
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.task-form input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cfd6e0;
+  background: #f8fafc;
+  transition: 0.2s ease;
+}
+
+.task-form input:focus {
+  border-color: #4b7bec;
+  box-shadow: 0 0 0 3px rgba(75, 123, 236, 0.2);
+  outline: none;
+}
+
+.task-form button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #4b7bec;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.task-form button:hover {
+  background: #3867d6;
+}
+
+/* ----------- Task List ----------- */
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ----------- Single Task Card ----------- */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 15px 18px;
+  border-radius: 14px;
+  border: 1px solid #dfe6ee;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.06);
+  transition: transform 0.15s ease;
+}
+
+.task-item:hover {
+  transform: translateY(-3px);
+}
+
+/* Left side (checkbox + text) */
+.task-item .left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.task-item input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+
+.task-item .meta strong {
+  font-size: 17px;
+  color: #1f2d3d;
+}
+
+.task-item .desc {
+  font-size: 13px;
+  margin-top: 3px;
+  color: #5e6d7b;
+}
+
+/* Done Task Style */
+.task-item.done {
+  background: #e9f5ec;
+  border-color: #b4dfc3;
+}
+
+.task-item.done strong {
+  color: #2b8a3e;
+  text-decoration: line-through;
+  opacity: 0.8;
+}
+
+.view{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.view .actions{
+align-content: center;
+}
+
+.task-item .edit{
+    width: 100%;
+    justify-content: center;
+}
+
+/* ----------- Actions (Edit/Delete) ----------- */
+.actions button {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.actions button:first-child {
+  background: #ffa502;
+  color: white;
+  margin-right: 6px;
+}
+
+.actions button:first-child:hover {
+  background: #e69502;
+}
+
+.actions button:last-child {
+  background: #ff4757;
+  color: white;
+}
+
+.actions button:last-child:hover {
+  background: #d63031;
+}
+
+/* ----------- Edit Mode Inputs ----------- */
+.task-item .edit input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cfd6e0;
+  background: #f8fafc;
+  margin-bottom: 8px;
+}
+
+.task-item .edit .actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
